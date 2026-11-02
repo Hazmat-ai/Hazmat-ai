@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Hazmat — Hamza Rizvi's open workshop</title>
+<desc id="desc">Charcoal, warm ivory and amber. A slowly rotating dashed dial surrounds a code symbol, with build, test, debug and commit labels. Inspired by cars, hardware and experimenting with code.</desc>
+<defs>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+</defs>
+<style>
+ text{font-family:Arial,Helvetica,sans-serif}
+ .mono{font-family:Consolas,Menlo,monospace}
+ .rotation{transform-origin:978px 178px;animation:turn 36s linear infinite}
+ @keyframes turn{to{transform:rotate(360deg)}}
+ @media(prefers-reduced-motion:reduce){.rotation{animation:none}}
+</style>
+<rect width="1200" height="360" rx="12" fill="#131714"/>
+<rect width="1200" height="360" rx="12" fill="url(#grid)"/>
+<path d="M40 82H1160M40 294H1160M768 82V294" fill="none" stroke="#343c36"/>
+<circle cx="52" cy="47" r="5" fill="#dca951"/>
+<text x="72" y="53" class="mono" font-size="17" fill="#ece9df" letter-spacing="2">HAMZA RIZVI</text>
+<text x="1148" y="52" text-anchor="end" class="mono" font-size="12" fill="#a2aaa1" letter-spacing="1.8">OPEN WORKSHOP / HAZMAT-AI</text>
+<text x="45" y="205" font-size="114" font-weight="700" letter-spacing="-7" fill="#eeeae0">hazmat.</text>
+<text x="52" y="252" class="mono" font-size="15" fill="#b2b9ae" letter-spacing="1.2">SIDE PROJECTS. EXPERIMENTS. THINGS THAT MOVE.</text>
+<text x="52" y="330" class="mono" font-size="16" fill="#dca951">models/</text>
+<text x="225" y="330" class="mono" font-size="16" fill="#dca951">services/</text>
+<text x="420" y="330" class="mono" font-size="16" fill="#dca951">interfaces/</text>
+<text x="644" y="330" class="mono" font-size="16" fill="#dca951">hardware/</text>
+<text x="1148" y="330" text-anchor="end" class="mono" font-size="12" fill="#a2aaa1">BUILD / TEST / DEBUG / COMMIT</text>
+<g transform="translate(978 178)">
+<circle r="100" fill="#131714" stroke="#343c36"/>
+<line x1="108.00" y1="0.00" x2="122.00" y2="0.00" stroke="#dca951" stroke-width="2"/><line x1="113.02" y1="14.88" x2="120.96" y2="15.92" stroke="#424844" stroke-width="1"/><line x1="110.12" y1="29.51" x2="117.84" y2="31.58" stroke="#424844" stroke-width="1"/><line x1="105.32" y1="43.63" x2="112.71" y2="46.69" stroke="#424844" stroke-width="1"/><line x1="93.53" y1="54.00" x2="105.66" y2="61.00" stroke="#dca951" stroke-width="2"/><line x1="90.44" y1="69.40" x2="96.79" y2="74.27" stroke="#424844" stroke-width="1"/><line x1="80.61" y1="80.61" x2="86.27" y2="86.27" stroke="#424844" stroke-width="1"/><line x1="69.40" y1="90.44" x2="74.27" y2="96.79" stroke="#424844" stroke-width="1"/><line x1="54.00" y1="93.53" x2="61.00" y2="105.66" stroke="#dca951" stroke-width="2"/><line x1="43.63" y1="105.32" x2="46.69" y2="112.71" stroke="#424844" stroke-width="1"/><line x1="29.51" y1="110.12" x2="31.58" y2="117.84" stroke="#424844" stroke-width="1"/><line x1="14.88" y1="113.02" x2="15.92" y2="120.96" stroke="#424844" stroke-width="1"/><line x1="0.00" y1="108.00" x2="0.00" y2="122.00" stroke="#dca951" stroke-width="2"/><line x1="-14.88" y1="113.02" x2="-15.92" y2="120.96" stroke="#424844" stroke-width="1"/><line x1="-29.51" y1="110.12" x2="-31.58" y2="117.84" stroke="#424844" stroke-width="1"/><line x1="-43.63" y1="105.32" x2="-46.69" y2="112.71" stroke="#424844" stroke-width="1"/><line x1="-54.00" y1="93.53" x2="-61.00" y2="105.66" stroke="#dca951" stroke-width="2"/><line x1="-69.40" y1="90.44" x2="-74.27" y2="96.79" stroke="#424844" stroke-width="1"/><line x1="-80.61" y1="80.61" x2="-86.27" y2="86.27" stroke="#424844" stroke-width="1"/><line x1="-90.44" y1="69.40" x2="-96.79" y2="74.27" stroke="#424844" stroke-width="1"/><line x1="-93.53" y1="54.00" x2="-105.66" y2="61.00" stroke="#dca951" stroke-width="2"/><line x1="-105.32" y1="43.63" x2="-112.71" y2="46.69" stroke="#424844" stroke-width="1"/><line x1="-110.12" y1="29.51" x2="-117.84" y2="31.58" stroke="#424844" stroke-width="1"/><line x1="-113.02" y1="14.88" x2="-120.96" y2="15.92" stroke="#424844" stroke-width="1"/><line x1="-108.00" y1="0.00" x2="-122.00" y2="0.00" stroke="#dca951" stroke-width="2"/><line x1="-113.02" y1="-14.88" x2="-120.96" y2="-15.92" stroke="#424844" stroke-width="1"/><line x1="-110.12" y1="-29.51" x2="-117.84" y2="-31.58" stroke="#424844" stroke-width="1"/><line x1="-105.32" y1="-43.63" x2="-112.71" y2="-46.69" stroke="#424844" stroke-width="1"/><line x1="-93.53" y1="-54.00" x2="-105.66" y2="-61.00" stroke="#dca951" stroke-width="2"/><line x1="-90.44" y1="-69.40" x2="-96.79" y2="-74.27" stroke="#424844" stroke-width="1"/><line x1="-80.61" y1="-80.61" x2="-86.27" y2="-86.27" stroke="#424844" stroke-width="1"/><line x1="-69.40" y1="-90.44" x2="-74.27" y2="-96.79" stroke="#424844" stroke-width="1"/><line x1="-54.00" y1="-93.53" x2="-61.00" y2="-105.66" stroke="#dca951" stroke-width="2"/><line x1="-43.63" y1="-105.32" x2="-46.69" y2="-112.71" stroke="#424844" stroke-width="1"/><line x1="-29.51" y1="-110.12" x2="-31.58" y2="-117.84" stroke="#424844" stroke-width="1"/><line x1="-14.88" y1="-113.02" x2="-15.92" y2="-120.96" stroke="#424844" stroke-width="1"/><line x1="-0.00" y1="-108.00" x2="-0.00" y2="-122.00" stroke="#dca951" stroke-width="2"/><line x1="14.88" y1="-113.02" x2="15.92" y2="-120.96" stroke="#424844" stroke-width="1"/><line x1="29.51" y1="-110.12" x2="31.58" y2="-117.84" stroke="#424844" stroke-width="1"/><line x1="43.63" y1="-105.32" x2="46.69" y2="-112.71" stroke="#424844" stroke-width="1"/><line x1="54.00" y1="-93.53" x2="61.00" y2="-105.66" stroke="#dca951" stroke-width="2"/><line x1="69.40" y1="-90.44" x2="74.27" y2="-96.79" stroke="#424844" stroke-width="1"/><line x1="80.61" y1="-80.61" x2="86.27" y2="-86.27" stroke="#424844" stroke-width="1"/><line x1="90.44" y1="-69.40" x2="96.79" y2="-74.27" stroke="#424844" stroke-width="1"/><line x1="93.53" y1="-54.00" x2="105.66" y2="-61.00" stroke="#dca951" stroke-width="2"/><line x1="105.32" y1="-43.63" x2="112.71" y2="-46.69" stroke="#424844" stroke-width="1"/><line x1="110.12" y1="-29.51" x2="117.84" y2="-31.58" stroke="#424844" stroke-width="1"/><line x1="113.02" y1="-14.88" x2="120.96" y2="-15.92" stroke="#424844" stroke-width="1"/>
+<circle r="74" fill="none" stroke="#343c36"/>
+<text x="0" y="13" text-anchor="middle" class="mono" font-size="40" fill="#eeeae0">&lt;/&gt;</text>
+<text x="0" y="39" text-anchor="middle" class="mono" font-size="10" letter-spacing="2" fill="#a2aaa1">IN THE WORKS</text>
+</g>
+<circle class="rotation" cx="978" cy="178" r="86" fill="none" stroke="#dca951" stroke-width="2" stroke-dasharray="8 127"/>
+</svg>
