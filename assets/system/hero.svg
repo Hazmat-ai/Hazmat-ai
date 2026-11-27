@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="System notification: a new Player, Hamza Rizvi, Developer and Designer, has entered the dungeon. A swirling gate cycles from blue to purple to red.">
+<title>System notification: a new Player, Hamza Rizvi, Developer and Designer, has entered the dungeon. A swirling gate cycles from blue to purple to red.</title>
+<style>
+  .sans{font-family:'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @keyframes soft{from{opacity:.35}to{opacity:1}}
+  @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+  @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+  @keyframes grow{from{transform:scaleX(.25)}to{transform:scaleX(1)}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes spinr{to{transform:rotate(-360deg)}}
+  @keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.9}100%{transform:translateY(-160px);opacity:0}}
+  @keyframes riseS{0%{transform:translateY(0);opacity:0}20%{opacity:.9}100%{transform:translateY(-90px);opacity:0}}
+  @keyframes draw{from{stroke-dashoffset:14}to{stroke-dashoffset:0}}
+  @keyframes glitchA{0%,88%,100%{opacity:0;transform:none}89%{opacity:.85;transform:translate(-5px,1px)}91%{opacity:.85;transform:translate(4px,-2px)}93%{opacity:.6;transform:translate(-2px,2px)}94%{opacity:0}}
+  @keyframes glitchB{0%,88%,100%{opacity:0;transform:none}89%{opacity:.85;transform:translate(5px,-1px)}91%{opacity:.85;transform:translate(-4px,2px)}93%{opacity:.6;transform:translate(3px,-1px)}94%{opacity:0}}
+  @keyframes flicker{0%,100%{opacity:1}41%{opacity:1}42%{opacity:.35}43%{opacity:1}77%{opacity:1}78%{opacity:.5}80%{opacity:1}}
+  @keyframes zap{0%,82%,100%{opacity:0}84%{opacity:1}86%{opacity:.2}88%{opacity:1}91%{opacity:0}}
+  @keyframes shake{0%,66%,92%,100%{transform:none}68%{transform:translate(2px,-1px)}70%{transform:translate(-2px,1px)}72%{transform:translate(1px,1px)}74%{transform:none}}
+  @keyframes levelup{0%,78%{opacity:0;transform:translateY(8px) scale(.7)}82%{opacity:1;transform:translateY(0) scale(1.15)}86%{transform:scale(1)}96%{opacity:1;transform:translateY(-6px)}100%{opacity:0;transform:translateY(-12px)}}
+  @keyframes plus{0%,60%{opacity:0;transform:translateY(6px)}70%{opacity:1}100%{opacity:0;transform:translateY(-26px)}}
+  .in{animation:soft .9s ease-out both}
+  .hin{animation:fadeUp .7s ease-out both}
+  .pulse{animation:pulse 2.6s ease-in-out infinite}
+  .blink{animation:blink 1.1s steps(1) infinite}
+  .flicker{animation:flicker 4.3s linear infinite}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="glowBig" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="blur" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="12"/></filter>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0b1c38" stop-opacity=".96"><animate attributeName="stop-color" values="#0b1c38;#0b1c38;#160d38;#160d38;#2a0a18;#2a0a18;#0b1c38" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></stop>
+    <stop offset="1" stop-color="#050c1c" stop-opacity=".96"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#3aa8ff" stop-opacity="0"><animate attributeName="stop-color" values="#3aa8ff;#3aa8ff;#8b5cff;#8b5cff;#ff2e5b;#ff2e5b;#3aa8ff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></stop>
+    <stop offset=".5" stop-color="#7fdcff"><animate attributeName="stop-color" values="#7fdcff;#7fdcff;#c9adff;#c9adff;#ff8fa8;#ff8fa8;#7fdcff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></stop>
+    <stop offset="1" stop-color="#3aa8ff" stop-opacity="0"><animate attributeName="stop-color" values="#3aa8ff;#3aa8ff;#8b5cff;#8b5cff;#ff2e5b;#ff2e5b;#3aa8ff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></stop>
+  </linearGradient>
+  <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" fill="#7fdcff" opacity=".045"/>
+  </pattern>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#1d3d6b" stroke-width=".6" opacity=".35"><animate attributeName="stroke" values="#1d3d6b;#1d3d6b;#2d1d6b;#2d1d6b;#5a1630;#5a1630;#1d3d6b" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></path>
+  </pattern>
+  
+  <radialGradient id="void" cx="0.779" cy=".5" r=".45">
+    <stop offset="0" stop-color="#2a3cff" stop-opacity=".6"><animate attributeName="stop-color" values="#2a3cff;#2a3cff;#5b1fd6;#5b1fd6;#c0102f;#c0102f;#2a3cff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></stop>
+    <stop offset=".35" stop-color="#16206b" stop-opacity=".35"><animate attributeName="stop-color" values="#16206b;#16206b;#2a0f63;#2a0f63;#4a0a1c;#4a0a1c;#16206b" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></stop>
+    <stop offset="1" stop-color="#04060d" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="core">
+    <stop offset="0" stop-color="#e8f6ff"/>
+    <stop offset=".25" stop-color="#7fdcff"><animate attributeName="stop-color" values="#7fdcff;#7fdcff;#c9adff;#c9adff;#ff8fa8;#ff8fa8;#7fdcff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></stop>
+    <stop offset=".6" stop-color="#3b2bd6" stop-opacity=".8"><animate attributeName="stop-color" values="#3b2bd6;#3b2bd6;#6a1fd6;#6a1fd6;#d0103a;#d0103a;#3b2bd6" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></stop>
+    <stop offset="1" stop-color="#090b2a" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="hazard" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="12" height="24" fill="#ff2e5b" opacity=".55"/>
+  </pattern>
+</defs>
+
+  <rect width="1200" height="420" fill="#04060d"/>
+  <rect width="1200" height="420" fill="url(#grid)"/>
+  <rect width="1200" height="420" fill="url(#void)"/>
+
+  <!-- red-gate alert strip: only during the crimson phase -->
+  <g opacity="0"><animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" repeatCount="indefinite"/>
+    <rect x="0" y="0" width="1200" height="22" fill="url(#hazard)"/>
+    <rect x="0" y="0" width="1200" height="22" fill="#2a0410" opacity=".55"/>
+    <text x="600.0" y="16" text-anchor="middle" class="mono blink" font-size="12" font-weight="700" letter-spacing="6" fill="#ffd0da">⚠ GATE INSTABILITY DETECTED ⚠</text>
+    <rect x="0" y="416" width="1200" height="4" fill="#ff2e5b" class="pulse"/>
+  </g>
+
+  <!-- gate -->
+  <ellipse cx="935" cy="214" rx="64" ry="52" fill="url(#core)" class="pulse" filter="url(#glowBig)"/>
+  <g style="transform-origin:935px 214px;animation:spin 26s linear infinite"><ellipse cx="935" cy="214" rx="190" ry="150" fill="none" stroke="#3aa8ff" stroke-width="2.4" stroke-dasharray="60 14 8 14" opacity="0.90" filter="url(#glow)"><animate attributeName="stroke" values="#3aa8ff;#3aa8ff;#8b5cff;#8b5cff;#ff2e5b;#ff2e5b;#3aa8ff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="-0.0s" repeatCount="indefinite"/></ellipse></g><g style="transform-origin:935px 214px;animation:spinr 18s linear infinite"><ellipse cx="935" cy="214" rx="160" ry="128" fill="none" stroke="#7fdcff" stroke-width="2.1" stroke-dasharray="120 30" opacity="0.82" filter="url(#glow)"><animate attributeName="stroke" values="#7fdcff;#7fdcff;#c9adff;#c9adff;#ff8fa8;#ff8fa8;#7fdcff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="-0.5s" repeatCount="indefinite"/></ellipse></g><g style="transform-origin:935px 214px;animation:spin 14s linear infinite"><ellipse cx="935" cy="214" rx="130" ry="104" fill="none" stroke="#3aa8ff" stroke-width="1.8" stroke-dasharray="40 10 4 10" opacity="0.74" filter="url(#glow)"><animate attributeName="stroke" values="#3aa8ff;#3aa8ff;#8b5cff;#8b5cff;#ff2e5b;#ff2e5b;#3aa8ff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="-1.0s" repeatCount="indefinite"/></ellipse></g><g style="transform-origin:935px 214px;animation:spinr 10s linear infinite"><ellipse cx="935" cy="214" rx="100" ry="80" fill="none" stroke="#7fdcff" stroke-width="1.5" stroke-dasharray="90 20" opacity="0.66" filter="url(#glow)"><animate attributeName="stroke" values="#7fdcff;#7fdcff;#c9adff;#c9adff;#ff8fa8;#ff8fa8;#7fdcff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="-1.5s" repeatCount="indefinite"/></ellipse></g><g style="transform-origin:935px 214px;animation:spin 7s linear infinite"><ellipse cx="935" cy="214" rx="70" ry="56" fill="none" stroke="#3aa8ff" stroke-width="1.2" stroke-dasharray="30 8" opacity="0.58" filter="url(#glow)"><animate attributeName="stroke" values="#3aa8ff;#3aa8ff;#8b5cff;#8b5cff;#ff2e5b;#ff2e5b;#3aa8ff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="-2.0s" repeatCount="indefinite"/></ellipse></g>
+  <polyline points="935,214 937,225 941,251 930,260 950,286 938,322 946,339" fill="none" stroke="#e8f6ff" stroke-width="1.6" filter="url(#glow)" opacity="0" style="animation:zap 4.4s linear -3.2s infinite"><animate attributeName="stroke" values="#7fdcff;#7fdcff;#c9adff;#c9adff;#ff8fa8;#ff8fa8;#7fdcff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></polyline><polyline points="935,214 949,233 961,247 980,251 997,278 1002,284 1030,310" fill="none" stroke="#e8f6ff" stroke-width="1.6" filter="url(#glow)" opacity="0" style="animation:zap 5.2s linear -4.4s infinite"><animate attributeName="stroke" values="#7fdcff;#7fdcff;#c9adff;#c9adff;#ff8fa8;#ff8fa8;#7fdcff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></polyline><polyline points="935,214 941,198 932,179 930,167 904,132 901,128 900,101" fill="none" stroke="#e8f6ff" stroke-width="1.6" filter="url(#glow)" opacity="0" style="animation:zap 3.9s linear -2.5s infinite"><animate attributeName="stroke" values="#7fdcff;#7fdcff;#c9adff;#c9adff;#ff8fa8;#ff8fa8;#7fdcff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></polyline><polyline points="935,214 918,225 904,245 887,259 871,274 847,272 832,302" fill="none" stroke="#e8f6ff" stroke-width="1.6" filter="url(#glow)" opacity="0" style="animation:zap 5.7s linear -2.8s infinite"><animate attributeName="stroke" values="#7fdcff;#7fdcff;#c9adff;#c9adff;#ff8fa8;#ff8fa8;#7fdcff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></polyline><polyline points="935,214 924,207 927,176 909,167 925,131 914,117 893,94" fill="none" stroke="#e8f6ff" stroke-width="1.6" filter="url(#glow)" opacity="0" style="animation:zap 5.3s linear -4.4s infinite"><animate attributeName="stroke" values="#7fdcff;#7fdcff;#c9adff;#c9adff;#ff8fa8;#ff8fa8;#7fdcff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></polyline>
+  <g fill="#7fdcff"><animate attributeName="fill" values="#7fdcff;#7fdcff;#c9adff;#c9adff;#ff8fa8;#ff8fa8;#7fdcff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/>
+  <circle cx="873.3" cy="265.6" r="1.7" opacity=".7" style="animation:rise 4.4s linear -4.3s infinite"/>
+  <circle cx="888.0" cy="249.9" r="1.5" opacity=".7" style="animation:rise 4.2s linear -3.5s infinite"/>
+  <circle cx="784.4" cy="255.4" r="1.4" opacity=".7" style="animation:rise 8.1s linear -1.0s infinite"/>
+  <circle cx="838.1" cy="346.7" r="2.1" opacity=".7" style="animation:rise 6.9s linear -3.2s infinite"/>
+  <circle cx="1101.7" cy="247.9" r="2.0" opacity=".7" style="animation:rise 5.4s linear -1.2s infinite"/>
+  <circle cx="801.2" cy="292.4" r="1.9" opacity=".7" style="animation:rise 4.9s linear -4.7s infinite"/>
+  <circle cx="983.6" cy="303.3" r="1.6" opacity=".7" style="animation:rise 4.3s linear -0.5s infinite"/>
+  <circle cx="832.1" cy="355.7" r="1.4" opacity=".7" style="animation:rise 5.6s linear -4.7s infinite"/>
+  <circle cx="918.6" cy="291.0" r="1.9" opacity=".7" style="animation:rise 7.5s linear -2.0s infinite"/>
+  <circle cx="961.0" cy="329.3" r="2.0" opacity=".7" style="animation:rise 7.6s linear -2.3s infinite"/>
+  <circle cx="1103.1" cy="260.1" r="1.4" opacity=".7" style="animation:rise 7.8s linear -1.2s infinite"/>
+  <circle cx="931.1" cy="246.7" r="1.7" opacity=".7" style="animation:rise 7.8s linear -4.6s infinite"/>
+  <circle cx="1066.4" cy="293.3" r="1.8" opacity=".7" style="animation:rise 7.0s linear -4.6s infinite"/>
+  <circle cx="919.7" cy="382.8" r="2.1" opacity=".7" style="animation:rise 6.4s linear -5.3s infinite"/>
+  <circle cx="781.2" cy="359.3" r="1.7" opacity=".7" style="animation:rise 9.0s linear -6.6s infinite"/>
+  <circle cx="859.6" cy="305.6" r="1.7" opacity=".7" style="animation:rise 4.1s linear -3.7s infinite"/>
+  <circle cx="818.8" cy="259.9" r="0.9" opacity=".7" style="animation:rise 7.8s linear -1.0s infinite"/>
+  <circle cx="846.7" cy="306.5" r="2.0" opacity=".7" style="animation:rise 4.4s linear -3.6s infinite"/>
+  <circle cx="952.3" cy="390.2" r="1.9" opacity=".7" style="animation:rise 8.3s linear -2.2s infinite"/>
+  <circle cx="905.4" cy="301.0" r="2.0" opacity=".7" style="animation:rise 8.8s linear -1.2s infinite"/>
+  <circle cx="821.7" cy="279.4" r="1.1" opacity=".7" style="animation:rise 6.4s linear -4.7s infinite"/>
+  <circle cx="852.0" cy="240.7" r="1.4" opacity=".7" style="animation:rise 5.8s linear -4.5s infinite"/>
+  <circle cx="1093.6" cy="357.4" r="1.5" opacity=".7" style="animation:rise 7.1s linear -5.4s infinite"/>
+  <circle cx="778.9" cy="392.9" r="1.9" opacity=".7" style="animation:rise 8.4s linear -6.4s infinite"/>
+  <circle cx="897.3" cy="307.8" r="0.9" opacity=".7" style="animation:rise 7.2s linear -0.5s infinite"/>
+  <circle cx="783.6" cy="275.5" r="1.0" opacity=".7" style="animation:rise 5.7s linear -0.4s infinite"/>
+  <circle cx="760.1" cy="265.7" r="0.9" opacity=".7" style="animation:rise 5.8s linear -0.2s infinite"/>
+  <circle cx="1066.0" cy="344.4" r="1.0" opacity=".7" style="animation:rise 5.3s linear -2.8s infinite"/>
+  <circle cx="887.5" cy="260.9" r="2.0" opacity=".7" style="animation:rise 9.0s linear -3.7s infinite"/>
+  <circle cx="929.3" cy="254.6" r="0.9" opacity=".7" style="animation:rise 5.7s linear -2.1s infinite"/>
+  <circle cx="1050.1" cy="267.4" r="0.8" opacity=".7" style="animation:rise 8.8s linear -4.2s infinite"/>
+  <circle cx="811.3" cy="332.3" r="0.8" opacity=".7" style="animation:rise 6.6s linear -7.8s infinite"/>
+  <circle cx="1062.2" cy="358.4" r="1.2" opacity=".7" style="animation:rise 5.8s linear -1.3s infinite"/>
+  <circle cx="1030.2" cy="330.5" r="1.9" opacity=".7" style="animation:rise 5.6s linear -1.8s infinite"/>
+  <circle cx="1044.0" cy="407.4" r="2.0" opacity=".7" style="animation:rise 8.0s linear -6.5s infinite"/>
+  <circle cx="1019.0" cy="278.5" r="1.5" opacity=".7" style="animation:rise 5.8s linear -0.2s infinite"/>
+  <circle cx="769.8" cy="287.5" r="1.2" opacity=".7" style="animation:rise 7.5s linear -7.7s infinite"/>
+  <circle cx="916.5" cy="399.3" r="2.2" opacity=".7" style="animation:rise 8.8s linear -2.9s infinite"/>
+  </g>
+  <text x="935" y="410" text-anchor="middle" class="mono" font-size="12" font-weight="400" letter-spacing="4" fill="#7d97bb" opacity="1" ><animate attributeName="opacity" values="1;1;0;0;0;0;1;1" keyTimes="0;.285;.29;.615;.62;.955;.96;1" dur="18s" repeatCount="indefinite"/>GATE DETECTED · RANK: UNKNOWN</text><text x="935" y="410" text-anchor="middle" class="mono" font-size="12" font-weight="400" letter-spacing="4" fill="#b9a2ff" opacity="0" ><animate attributeName="opacity" values="0;0;1;1;0;0;0;0" keyTimes="0;.285;.29;.615;.62;.955;.96;1" dur="18s" repeatCount="indefinite"/>HIDDEN DUNGEON · ENTRY GRANTED</text><text x="935" y="410" text-anchor="middle" class="mono" font-size="12" font-weight="400" letter-spacing="4" fill="#ff8fa8" opacity="0" ><animate attributeName="opacity" values="0;0;0;0;1;1;0;0" keyTimes="0;.285;.29;.615;.62;.955;.96;1" dur="18s" repeatCount="indefinite"/>RED GATE · EXIT SEALED</text>
+
+  <!-- notification window (shakes during the red phase) -->
+  <g style="animation:shake 18s linear infinite">
+  <g class="hin">
+  <rect x="56" y="62" width="650" height="300" rx="3" fill="url(#panel)"/>
+  <rect x="56" y="62" width="650" height="300" rx="3" fill="url(#scanlines)"/>
+  <rect x="56" y="62" width="650" height="300" rx="3" fill="none" stroke="#3aa8ff" stroke-width="1.4" opacity=".9" filter="url(#glow)" class="pulse"><animate attributeName="stroke" values="#3aa8ff;#3aa8ff;#8b5cff;#8b5cff;#ff2e5b;#ff2e5b;#3aa8ff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></rect>
+  <rect x="62" y="68" width="638" height="288" rx="2" fill="none" stroke="#3aa8ff" stroke-width=".6" opacity=".35"><animate attributeName="stroke" values="#3aa8ff;#3aa8ff;#8b5cff;#8b5cff;#ff2e5b;#ff2e5b;#3aa8ff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></rect>
+  <rect x="56" y="62" width="650" height="300" rx="3" fill="none" stroke="#7fdcff" stroke-width="2" stroke-linecap="round" stroke-dasharray="220 1900" filter="url(#glow)"><animate attributeName="stroke-dashoffset" from="0" to="-2120" dur="9s" repeatCount="indefinite"/><animate attributeName="stroke" values="#7fdcff;#7fdcff;#c9adff;#c9adff;#ff8fa8;#ff8fa8;#7fdcff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></rect>
+  <path d="M56 80V62H74M688 62H706V80M706 344V362H688M74 362H56V344"
+        fill="none" stroke="#7fdcff" stroke-width="3" filter="url(#glow)"><animate attributeName="stroke" values="#7fdcff;#7fdcff;#c9adff;#c9adff;#ff8fa8;#ff8fa8;#7fdcff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></path></g>
+  <g class="hin" style="animation-delay:.25s">
+    <circle cx="104" cy="114" r="17" fill="none" stroke="#7fdcff" stroke-width="2.2" filter="url(#glow)"><animate attributeName="stroke" values="#7fdcff;#7fdcff;#c9adff;#c9adff;#ff8fa8;#ff8fa8;#7fdcff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></circle>
+    <text x="104" y="121" text-anchor="middle" class="sans" font-size="20" font-weight="800" fill="#dcefff">!</text>
+    <text x="134" y="121" text-anchor="start" class="sans" font-size="19" font-weight="700" letter-spacing="7" fill="#dcefff" opacity="1" filter="url(#glow)"><animate attributeName="opacity" values="1;1;0;0;0;0;1;1" keyTimes="0;.285;.29;.615;.62;.955;.96;1" dur="18s" repeatCount="indefinite"/>NOTIFICATION</text><text x="134" y="121" text-anchor="start" class="sans" font-size="19" font-weight="700" letter-spacing="7" fill="#e6dcff" opacity="0" filter="url(#glow)"><animate attributeName="opacity" values="0;0;1;1;0;0;0;0" keyTimes="0;.285;.29;.615;.62;.955;.96;1" dur="18s" repeatCount="indefinite"/>HIDDEN QUEST</text><text x="134" y="121" text-anchor="start" class="sans" font-size="19" font-weight="700" letter-spacing="7" fill="#ffd0da" opacity="0" filter="url(#glow)"><animate attributeName="opacity" values="0;0;0;0;1;1;0;0" keyTimes="0;.285;.29;.615;.62;.955;.96;1" dur="18s" repeatCount="indefinite"/>WARNING</text>
+    <line x1="84" y1="144" x2="678" y2="144" stroke="url(#edge)" stroke-width="1.2"/>
+  </g>
+  <g class="hin" style="animation-delay:.6s">
+    <text x="84" y="180" text-anchor="start" class="mono" font-size="16" font-weight="400" letter-spacing="0" fill="#7d97bb" opacity="1" ><animate attributeName="opacity" values="1;1;0;0;0;0;1;1" keyTimes="0;.285;.29;.615;.62;.955;.96;1" dur="18s" repeatCount="indefinite"/>A new Player has entered the dungeon.</text><text x="84" y="180" text-anchor="start" class="mono" font-size="16" font-weight="400" letter-spacing="0" fill="#b9a2ff" opacity="0" ><animate attributeName="opacity" values="0;0;1;1;0;0;0;0" keyTimes="0;.285;.29;.615;.62;.955;.96;1" dur="18s" repeatCount="indefinite"/>Hidden quest unlocked: build something new.</text><text x="84" y="180" text-anchor="start" class="mono" font-size="16" font-weight="400" letter-spacing="0" fill="#ff8fa8" opacity="0" ><animate attributeName="opacity" values="0;0;0;0;1;1;0;0" keyTimes="0;.285;.29;.615;.62;.955;.96;1" dur="18s" repeatCount="indefinite"/>A red gate has opened. Enter anyway?</text>
+  </g>
+  <g class="hin" style="animation-delay:1s">
+    <text x="82" y="244" class="sans" font-size="58" font-weight="800" letter-spacing="3" fill="#3aa8ff" filter="url(#blur)" opacity=".85"><animate attributeName="fill" values="#3aa8ff;#3aa8ff;#8b5cff;#8b5cff;#ff2e5b;#ff2e5b;#3aa8ff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/>HAMZA RIZVI</text>
+    <text x="82" y="244" class="sans" font-size="58" font-weight="800" letter-spacing="3" fill="#ff2e5b" style="animation:glitchA 5.5s linear infinite" opacity="0">HAMZA RIZVI</text>
+    <text x="82" y="244" class="sans" font-size="58" font-weight="800" letter-spacing="3" fill="#7fdcff" style="animation:glitchB 5.5s linear infinite" opacity="0">HAMZA RIZVI</text>
+    <text x="82" y="244" class="sans flicker" font-size="58" font-weight="800" letter-spacing="3" fill="#f4faff">HAMZA RIZVI</text>
+  </g>
+  <g class="hin" style="animation-delay:1.4s">
+    <text x="84" y="282" class="mono" font-size="15" fill="#7d97bb">CLASS</text>
+    <text x="146" y="282" class="mono" font-size="15" fill="#7fdcff"><animate attributeName="fill" values="#7fdcff;#7fdcff;#c9adff;#c9adff;#ff8fa8;#ff8fa8;#7fdcff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/>Developer × Designer</text>
+    <text x="392" y="282" class="mono" font-size="15" fill="#7d97bb">GUILD</text>
+    <text x="454" y="282" class="mono" font-size="15" fill="#7fdcff"><animate attributeName="fill" values="#7fdcff;#7fdcff;#c9adff;#c9adff;#ff8fa8;#ff8fa8;#7fdcff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/>Wilfrid Laurier</text>
+  </g>
+  <g class="hin" style="animation-delay:1.9s">
+    <text x="84" y="327" class="mono" font-size="15" fill="#dcefff">Open the quest log below?</text>
+    <rect x="368" y="307" width="112" height="30" rx="2" fill="#0f2a52" stroke="#7fdcff" stroke-width="1.4" filter="url(#glow)" class="pulse"><animate attributeName="stroke" values="#7fdcff;#7fdcff;#c9adff;#c9adff;#ff8fa8;#ff8fa8;#7fdcff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/><animate attributeName="fill" values="#0b1c38;#0b1c38;#160d38;#160d38;#2a0a18;#2a0a18;#0b1c38" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></rect>
+    <text x="424" y="327" text-anchor="middle" class="mono" font-size="14" font-weight="700" letter-spacing="2" fill="#dcefff">ACCEPT</text>
+    <rect x="494" y="307" width="72" height="30" rx="2" fill="none" stroke="#7d97bb" stroke-width="1" opacity=".6"/>
+    <text x="530" y="327" text-anchor="middle" class="mono" font-size="14" letter-spacing="2" fill="#7d97bb" opacity=".7">NO</text>
+    <rect x="576" y="314" width="9" height="16" fill="#7fdcff" class="blink"><animate attributeName="fill" values="#7fdcff;#7fdcff;#c9adff;#c9adff;#ff8fa8;#ff8fa8;#7fdcff" keyTimes="0;.25;.33;.58;.66;.92;1" dur="18s" begin="0s" repeatCount="indefinite"/></rect>
+  </g>
+  </g>
+
+  <g opacity=".16">
+    <rect x="-120" y="0" width="90" height="420" fill="url(#edge)" transform="skewX(-18)">
+      <animate attributeName="x" values="-200;1400" dur="6s" begin="2.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect width="1200" height="420" fill="url(#scanlines)"/>
+  <text x="1176" y="44" text-anchor="end" class="mono" font-size="11" letter-spacing="3" fill="#7d97bb" opacity=".7">[ SYSTEM ]</text>
+
+</svg>
